@@ -116,7 +116,7 @@ const Home = () => {
               transition={{ duration: 0.6 }}
             >
               <h1 className="hero-title-modern">
-                Launch Your Business in the UAE — <span>Fast, Simple, 100% Legal</span>
+                Your UAE Business Starts Here — <span>We Handle Everything Else</span>
               </h1>
             </motion.div>
             
