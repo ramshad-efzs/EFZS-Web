@@ -168,7 +168,7 @@ const CostCalculator = () => {
     doc.setFont('helvetica', 'normal')
     doc.text('FZC LLC | Business Centre', logoX, 27)
     doc.text('Sharjah Publishing City Free Zone', logoX, 33)
-    doc.text('Phone: +971 52 167 6155 | Website: www.easyfreezonesetup.com', logoX, 39)
+    doc.text('Phone: +971 55 418 2103 | Website: www.easyfreezonesetup.com', logoX, 39)
 
     doc.setTextColor(0, 0, 0)
     doc.setFontSize(32)
@@ -192,7 +192,7 @@ const CostCalculator = () => {
     yPos += 5
     doc.text('Email: info@easyfreezonesetup.com', rightColX, yPos, { align: 'right' })
     yPos += 5
-    doc.text('Phone: +971 52 167 6155', rightColX, yPos, { align: 'right' })
+    doc.text('Phone: +971 55 418 2103', rightColX, yPos, { align: 'right' })
 
     yPos = headerHeight + 15
     doc.setFont('helvetica', 'bold')
